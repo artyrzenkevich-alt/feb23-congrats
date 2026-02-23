@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>С 23 Февраля, Папа!</title>
+    <!-- Подключаем библиотеку для конфетти -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #0b3a2e, #1a4a3a);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        
+        .container {
+            text-align: center;
+            padding: 40px;
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 30px;
+            border: 3px solid gold;
+            box-shadow: 0 0 50px rgba(255, 215, 0, 0.3);
+            max-width: 800px;
+            margin: 20px;
+        }
+        
+        h1 {
+            font-size: 56px;
+            color: gold;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            animation: glow 2s ease-in-out infinite;
+        }
+        
+        @keyframes glow {
+            0% { text-shadow: 0 0 10px gold; }
+            50% { text-shadow: 0 0 30px gold, 0 0 50px orange; }
+            100% { text-shadow: 0 0 10px gold; }
+        }
+        
+        .date {
+            font-size: 28px;
+            color: #ffd700;
+            margin-bottom: 30px;
+            border-bottom: 2px solid gold;
+            padding-bottom: 15px;
+            display: inline-block;
+        }
+        
+        .congrats-text {
+            font-size: 26px;
+            line-height: 1.6;
+            margin: 30px 0;
+            background-color: rgba(255, 215, 0, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+        }
+        
+        .signature {
+            font-size: 32px;
+            color: gold;
+            margin-top: 40px;
+            font-style: italic;
+        }
+        
+        .emoji-big {
+            font-size: 60px;
+            margin: 20px 0;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .military-badge {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            font-size: 40px;
+            margin: 30px 0;
+        }
+        
+        .footer-note {
+            margin-top: 30px;
+            font-size: 18px;
+            opacity: 0.8;
+        }
+        
+        .tank {
+            font-size: 50px;
+            animation: drive 4s infinite;
+            display: inline-block;
+        }
+        
+        @keyframes drive {
+            0% { transform: translateX(-50px); opacity: 0; }
+            50% { transform: translateX(0); opacity: 1; }
+            100% { transform: translateX(50px); opacity: 0; }
+        }
+        
+        /* Стили для большой кнопки */
+        .big-button {
+            background: linear-gradient(45deg, gold, orange);
+            border: none;
+            border-radius: 60px;
+            padding: 30px 80px;
+            font-size: 48px;
+            font-weight: bold;
+            color: #0b3a2e;
+            cursor: pointer;
+            margin: 40px auto;
+            box-shadow: 0 0 30px gold;
+            transition: 0.3s;
+            border: 3px solid white;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            animation: pulse 1.5s infinite;
+            display: block;
+        }
+        
+        .big-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 50px gold;
+            background: linear-gradient(45deg, orange, gold);
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="tank">🎖️</div>
+        
+        <div class="military-badge">
+            <span>⭐</span>
+            <span>🔥</span>
+            <span>⚔️</span>
+            <span>🛡️</span>
+            <span>⭐</span>
+        </div>
+        
+        <h1>С 23 Февраля!</h1>
+        <div class="date">День защитника Отечества</div>
+        
+        <!-- Большая кнопка -->
+        <button class="big-button" onclick="showCongrats()">
+            НАЖМИ СЮДА 🎖️
+        </button>
+        
+        <div class="congrats-text">
+            <p>Дорогой Папа! 💙</p>
+            <p>Поздравляю тебя с 23 Февраля!<br>
+            Ты — мой главный защитник и пример<br>
+            настоящего мужчины. Спасибо за твою силу,<br>
+            заботу и любовь. Желаю тебе богатырского<br>
+            здоровья, счастья и мирного неба над головой!</p>
+            <p>Ты лучший! 🎖️</p>
+        </div>
+        
+        <div class="emoji-big">
+            🎉 🎊 🎈 🎁
+        </div>
+        
+        <div class="signature">
+            С любовью, твой сын Artur
+        </div>
+        
+        <div class="footer-note">
+            ⭐ 23 февраля 2026 ⭐
+        </div>
+        
+        <div style="margin-top: 20px; font-size: 30px;">
+            🚁 🚂 🚀
+        </div>
+    </div>
+
+    <script>
+        function showCongrats() {
+            // Сначала показываем уведомление
+            alert("Привет! Ещё раз поздравляю тебя с Днём защитника Отечества! Этот сайт я написал тебе сам в рамках своего обучения vibe coding (написание сайтов при помощи ИИ инструментов). Надеюсь, ты оценишь! 🎉");
+            
+            // После закрытия уведомления запускаем салют
+            startFireworks();
+        }
+
+        function startFireworks() {
+            // Делаем несколько залпов салюта
+            
+            // Первый залп - золотой
+            confetti({
+                particleCount: 100,
+                spread: 70,
+                origin: { y: 0.6 },
+                colors: ['#ffd700', '#ffa500', '#ff4500']
+            });
+            
+            // Второй залп - через 0.2 секунды, слева
+            setTimeout(() => {
+                confetti({
+                    particleCount: 80,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0, y: 0.5 },
+                    colors: ['#ff0000', '#ffffff', '#0000ff']
+                });
+            }, 200);
+            
+            // Третий залп - через 0.4 секунды, справа
+            setTimeout(() => {
+                confetti({
+                    particleCount: 80,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1, y: 0.5 },
+                    colors: ['#00ff00', '#ffff00', '#ff00ff']
+                });
+            }, 400);
+            
+            // Четвертый залп - через 0.6 секунд, по центру, много
+            setTimeout(() => {
+                confetti({
+                    particleCount: 150,
+                    spread: 100,
+                    origin: { y: 0.5 },
+                    colors: ['#38bdf8', '#ffd700', '#ff69b4', '#7fff00']
+                });
+            }, 600);
+            
+            // Финальный взрыв через 1 секунду
+            setTimeout(() => {
+                confetti({
+                    particleCount: 300,
+                    spread: 120,
+                    origin: { y: 0.4 },
+                    startVelocity: 25
+                });
+            }, 1000);
+        }
+    </script>
+</body>
+</html>
